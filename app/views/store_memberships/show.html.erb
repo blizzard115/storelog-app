@@ -6,6 +6,9 @@
     <p class="mt-1 font-semibold text-indigo-700">
       🏬 <%= current_user.store.name %>
     </p>
+    <p class="mt-2 text-sm text-gray-600">
+      店舗コード：<span class="font-semibold text-gray-800"><%= current_user.store.store_code %></span>
+    </p>
   </div>
 
   <%= form_with scope: :store_membership, url: store_membership_path, method: :patch, local: true do |f| %>
@@ -25,4 +28,14 @@
     <%= f.submit "店舗に参加する",
       class: "w-full bg-indigo-600 text-white py-2 rounded-md hover:bg-indigo-700 transition" %>
   <% end %>
+
+  <div class="mt-6 border-t border-gray-200 pt-6">
+    <p class="text-sm text-gray-500 mb-3">
+      新しい店舗用の売り場ノートを作成する場合はこちらから作成できます。
+    </p>
+
+    <%= link_to "新しい売り場ノートを作成する",
+      new_store_path,
+      class: "inline-block w-full text-center bg-white text-indigo-600 border border-indigo-600 py-2 rounded-md hover:bg-indigo-50 transition" %>
+  </div>
 </div>
