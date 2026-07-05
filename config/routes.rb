@@ -7,5 +7,6 @@ Rails.application.routes.draw do
   end
 
   resources :users, only: [:show]
+  resources :stores, only: [:new, :create]
   resource :store_membership, only: [:show, :update]
 end

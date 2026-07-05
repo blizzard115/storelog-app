@@ -28,6 +28,12 @@ RSpec.describe 'StoreMemberships', type: :request do
 
         expect(response.body).to include(current_store.name)
       end
+
+      it '現在の店舗コードが表示される' do
+        get store_membership_path
+
+        expect(response.body).to include(current_store.store_code)
+      end
     end
   end
 
