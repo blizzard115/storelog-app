@@ -24,7 +24,7 @@ RSpec.describe 'Stores', type: :system do
       created_store = Store.find_by!(name: '新しい売り場')
 
       expect(current_path).to eq(posts_path)
-      expect(page).to have_content('新しい売り場を作成しました')
+      expect(page).to have_content('新しい売り場ノート『新しい売り場』を作成しました')
       expect(user.reload.store).to eq(created_store)
 
       visit store_membership_path

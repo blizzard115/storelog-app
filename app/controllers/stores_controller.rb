@@ -16,7 +16,7 @@ class StoresController < ApplicationController
       current_user.update!(store: @store)
     end
 
-    redirect_to posts_path, notice: "#{@store.name}を作成しました"
+    redirect_to posts_path, notice: "新しい売り場ノート『#{@store.name}』を作成しました"
   rescue ActiveRecord::RecordInvalid
     flash.now[:alert] = '売り場ノートの作成に失敗しました'
     render :new, status: :unprocessable_content

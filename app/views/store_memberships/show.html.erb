@@ -9,6 +9,9 @@
     <p class="mt-2 text-sm text-gray-600">
       店舗コード：<span class="font-semibold text-gray-800"><%= current_user.store.store_code %></span>
     </p>
+    <p class="mt-1 text-xs text-gray-500">
+      このコードを共有すると、他のユーザーがこの売り場ノートに参加できます。
+    </p>
   </div>
 
   <%= form_with scope: :store_membership, url: store_membership_path, method: :patch, local: true do |f| %>
