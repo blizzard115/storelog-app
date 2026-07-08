@@ -295,3 +295,10 @@ RSpecを導入し、主要機能のテストを実装しています。
 ### マイページ
 
 ![マイページ](screenshots/mypage.png)
+
+## ER図
+
+StoreLogでは、storesを中心にusersとpostsを紐づけることで、店舗ごとのデータ分離を行っています。
+また、readsテーブルでUserとPostの組み合わせを管理し、スタッフごとの既読状態を表現しています。
+
+![ER図](images/storelog.png)
